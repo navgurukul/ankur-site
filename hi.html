@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>अंकुर: मुफ़्त फोकस टाइमर, स्टडी टाइमर और आदत ट्रैकर। कोई विज्ञापन नहीं, कोई सब्सक्रिप्शन नहीं</title>
+  <meta name="description" content="अंकुर Android के लिए मुफ़्त पोमोडोरो फोकस टाइमर, स्टडी टाइमर और आदत ट्रैकर है। जब तक आप पढ़ते हैं, अंकुर बढ़ता है। परीक्षा काउंटडाउन, लगातार दिन, विजेट। कोई विज्ञापन नहीं, कोई सब्सक्रिप्शन नहीं, बिना इंटरनेट के चलता है।">
+  <meta name="theme-color" content="#F5F8F1">
+  <link rel="icon" href="icon.png">
+  <link rel="canonical" href="https://navgurukul.github.io/ankur-site/hi.html">
+  <meta property="og:title" content="अंकुर: मुफ़्त फोकस टाइमर, पढ़ते समय अंकुर बढ़ता है">
+  <meta property="og:description" content="पोमोडोरो और स्टडी टाइमर, आदत ट्रैकर और परीक्षा काउंटडाउन। मुफ़्त, कोई विज्ञापन नहीं, कोई सब्सक्रिप्शन नहीं, बिना इंटरनेट।">
+  <meta property="og:image" content="https://navgurukul.github.io/ankur-site/feature.png">
+  <meta property="og:type" content="website">
+  <link rel="alternate" hreflang="en" href="https://navgurukul.github.io/ankur-site/">
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@type": "MobileApplication", "name": "अंकुर: फोकस और स्टडी टाइमर",
+   "operatingSystem": "Android", "applicationCategory": "ProductivityApplication",
+   "offers": {"@type": "Offer", "price": "0", "priceCurrency": "INR"},
+   "publisher": {"@type": "Organization", "name": "NavGurukul", "url": "https://www.navgurukul.org/"},
+   "downloadUrl": "https://play.google.com/store/apps/details?id=org.navgurukul.ankur"}
+  </script>
+  <style>
+    /* A static page with no trackers: the app promises that nothing leaves your phone, so the site keeps it simple too. */
+    @font-face { font-family: "Baloo 2"; src: url(baloo2_extrabold.ttf) format("truetype"); font-weight: 800; font-display: swap; }
+    :root { --leaf: #2F7D4F; --leaf-dark: #1E5A37; --leaf-light: #6DB36B; --wash: #E3F0E2; --bg: #F5F8F1; --ink: #1D2620;
+      --muted: #5C6A60; --soil: #8A6A4F; --sand: #F3E8DB; --sun: #F2B33D; --white: #fff; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--ink); font: 400 18px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif; }
+    a { color: var(--leaf-dark); }
+    h1, h2, h3 { font-family: "Baloo 2", system-ui, sans-serif; font-weight: 800; line-height: 1.1; margin: 0; }
+    h1 { font-size: clamp(38px, 6vw, 62px); }
+    h2 { font-size: clamp(28px, 4vw, 40px); margin-bottom: 12px; }
+    h3 { font-size: 22px; margin-bottom: 6px; }
+    p { margin: 0 0 12px; }
+    .wrap { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+    section { padding: 60px 0; }
+    header { padding: 18px 0; }
+    header .wrap { display: flex; align-items: center; gap: 12px; }
+    .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--ink); font: 800 26px "Baloo 2", system-ui, sans-serif; }
+    .brand img { width: 40px; height: 40px; border-radius: 10px; }
+    header nav { margin-left: auto; display: flex; gap: 18px; align-items: center; font-weight: 600; font-size: 16px; }
+    header nav a { text-decoration: none; color: var(--ink); }
+    .play { display: inline-flex; align-items: center; gap: 12px; background: var(--ink); color: var(--white); text-decoration: none;
+      border-radius: 14px; padding: 8px 22px 8px 18px; min-height: 60px; }
+    .play svg { width: 26px; height: 26px; flex: none; }
+    .play span { display: flex; flex-direction: column; line-height: 1.1; }
+    .play small { font-size: 12px; letter-spacing: .04em; text-transform: uppercase; opacity: .85; }
+    .play b { font: 800 22px "Baloo 2", system-ui, sans-serif; }
+    .play:focus-visible { outline: 3px solid var(--sun); outline-offset: 3px; }
+    .hero { padding: 24px 0 56px; }
+    .hero .wrap { display: grid; grid-template-columns: 1.1fr .9fr; gap: 40px; align-items: center; }
+    .hero h1 em { font-style: normal; color: var(--leaf); }
+    .lead { font-size: 20px; max-width: 560px; margin: 18px 0 26px; }
+    .pills { display: flex; flex-wrap: wrap; gap: 10px; margin: 22px 0 0; padding: 0; list-style: none; }
+    .pills li { background: var(--white); border: 2px solid var(--wash); border-radius: 20px; padding: 6px 14px; font-size: 15px; font-weight: 700; color: var(--leaf-dark); }
+    .phone { justify-self: center; width: min(320px, 80vw); border: 12px solid var(--ink); border-radius: 44px; overflow: hidden; background: var(--white);
+      box-shadow: 0 20px 60px rgba(29, 38, 32, .18); }
+    .phone img { width: 100%; display: block; }
+    .white { background: var(--white); }
+    .grid { display: grid; gap: 20px; grid-template-columns: repeat(3, 1fr); }
+    .card { background: var(--bg); border-radius: 24px; padding: 24px; }
+    .card p { font-size: 16px; margin: 0; color: var(--muted); }
+    .card .ic { width: 44px; height: 44px; border-radius: 14px; background: var(--wash); display: grid; place-items: center; margin-bottom: 12px; }
+    .shots { display: flex; gap: 18px; overflow-x: auto; padding: 8px 0 18px; scroll-snap-type: x mandatory; }
+    .shots img { height: 520px; border-radius: 20px; scroll-snap-align: start; box-shadow: 0 8px 30px rgba(29, 38, 32, .12); }
+    .compare { width: 100%; border-collapse: collapse; background: var(--white); border-radius: 20px; overflow: hidden; margin-top: 20px; font-size: 16px; }
+    .compare th, .compare td { padding: 12px 16px; text-align: left; border-bottom: 1px solid #eee; }
+    .compare th { background: var(--wash); }
+    .compare td.y { color: var(--leaf); font-weight: 700; }
+    .faq details { background: var(--white); border-radius: 16px; padding: 16px 20px; margin-bottom: 12px; }
+    .faq summary { font-weight: 700; cursor: pointer; }
+    .faq p { margin: 10px 0 0; color: var(--muted); }
+    .cta { background: var(--leaf); color: var(--white); border-radius: 36px; padding: 48px; text-align: center; }
+    .cta h2 { color: var(--white); }
+    footer { padding: 40px 0 56px; font-size: 15px; color: var(--muted); }
+    footer .wrap { display: flex; flex-wrap: wrap; gap: 16px 28px; }
+    @media (max-width: 900px) {
+      .hero .wrap { grid-template-columns: 1fr; }
+      .grid { grid-template-columns: 1fr 1fr; }
+      .shots img { height: 420px; }
+    }
+    @media (max-width: 560px) {
+      section { padding: 44px 0; }
+      .grid { grid-template-columns: 1fr; }
+      header nav a.plain { display: none; }
+      .cta { padding: 32px 20px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <a class="brand" href="./"><img src="icon.png" alt="">अंकुर</a>
+      <nav>
+        <a class="plain" href="#features">ख़ूबियाँ</a>
+        <a class="plain" href="#faq">सवाल</a>
+        <a href="./" lang="en">English</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <div>
+          <h1>ध्यान लगाओ। <em>अंकुर बढ़ते देखो।</em></h1>
+          <p class="lead">अंकुर एक मुफ़्त फोकस टाइमर, स्टडी टाइमर और आदत ट्रैकर है। बीज लगाओ, बिना भटके पढ़ो, और वह पेड़ बन जाता है। हर पूरा सेशन आपके बग़ीचे में एक पेड़ जोड़ता है।</p>
+          <a class="play" href="https://play.google.com/store/apps/details?id=org.navgurukul.ankur&amp;referrer=utm_source%3Dankur_site_hi">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M4 2.5v19l10-9.5L4 2.5zm11.4 10.8 2.6 2.5-11.3 6.4 8.7-8.9zm0-2.6L6.7 1.8 18 8.2l-2.6 2.5zm3.9-1.7 3 1.7c.9.5.9 1.6 0 2.1l-3 1.7-2.8-2.7 2.8-2.8z"/></svg>
+            <span><small>पाएँ</small><b>Google Play</b></span>
+          </a>
+          <ul class="pills">
+            <li>मुफ़्त</li><li>कोई विज्ञापन नहीं</li><li>कोई सब्सक्रिप्शन नहीं</li><li>बिना इंटरनेट</li><li>अकाउंट की ज़रूरत नहीं</li><li>हिन्दी और English</li>
+          </ul>
+        </div>
+        <div class="phone"><img src="shots/focus-en.png" alt="अंकुर फोकस टाइमर: काउंटडाउन के घेरे में बढ़ता अंकुर" width="720" height="1280"></div>
+      </div>
+    </section>
+
+    <section class="white" id="features">
+      <div class="wrap">
+        <h2>अच्छी पढ़ाई के लिए सब कुछ, मुफ़्त</h2>
+        <p>दूसरे फोकस ऐप अपनी अच्छी चीज़ें महीने के सब्सक्रिप्शन के पीछे रखते हैं या स्क्रीन विज्ञापनों से भर देते हैं। अंकुर में सब कुछ मुफ़्त है, हमेशा के लिए।</p>
+        <div class="grid" style="margin-top:24px">
+          <div class="card"><div class="ic">⏱</div><h3>पोमोडोरो और स्टडी टाइमर</h3><p>25/5 पोमोडोरो, 50 मिनट गहरा फोकस, अपनी पसंद का समय, या लंबी पढ़ाई के लिए आगे गिनने वाला टाइमर। ब्रेक अपने आप शुरू होता है।</p></div>
+          <div class="card"><div class="ic">🌱</div><h3>बढ़ता अंकुर</h3><p>ध्यान लगाए रखो तो अंकुर पेड़ बन जाता है। बीच में छोड़ दो तो मुरझा जाता है। आपका बग़ीचा आपकी हफ़्ते भर की मेहनत दिखाता है।</p></div>
+          <div class="card"><div class="ic">🔒</div><h3>स्क्रीन बंद, टाइमर चालू</h3><p>फ़ोन लॉक करने पर भी टाइमर चलता रहता है और समय पर ख़त्म होता है, चाहे फ़ोन ऐप बंद कर दे।</p></div>
+          <div class="card"><div class="ic">🔕</div><h3>कम भटकाव</h3><p>फोकस के समय Do Not Disturb चालू करें, और सेशन के बीच Instagram या YouTube खोलने पर हल्की याद दिलाई जाए।</p></div>
+          <div class="card"><div class="ic">✅</div><h3>आदत ट्रैकर</h3><p>रोज़ की आदतें, चुने हुए दिन या हफ़्ते में कुछ बार। लगातार दिन, 12 हफ़्तों का रिकॉर्ड और याद दिलाने वाले संदेश।</p></div>
+          <div class="card"><div class="ic">📅</div><h3>परीक्षा काउंटडाउन</h3><p>बोर्ड परीक्षा, NEET, JEE, CUET: कितने दिन बचे हैं, होम स्क्रीन और विजेट पर देखें।</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <h2>देखिए</h2>
+        <div class="shots">
+          <img src="shots/home-hi.png" alt="आज का लक्ष्य और शुरू करने का बटन" loading="lazy">
+          <img src="shots/focus-hi.png" alt="चलता हुआ फोकस सेशन" loading="lazy">
+          <img src="shots/habits-hi.png" alt="लगातार दिनों के साथ आदत ट्रैकर" loading="lazy">
+          <img src="shots/stats-hi.png" alt="पिछले 7 दिनों का फोकस" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <section class="white">
+      <div class="wrap">
+        <h2>मुफ़्त मतलब मुफ़्त</h2>
+        <table class="compare">
+          <tr><th></th><th>अंकुर</th><th>आम फोकस ऐप</th></tr>
+          <tr><td>क़ीमत</td><td class="y">मुफ़्त, हर सुविधा</td><td>अच्छी सुविधाओं के लिए महीने का सब्सक्रिप्शन</td></tr>
+          <tr><td>विज्ञापन</td><td class="y">कोई नहीं</td><td>पॉप-अप विज्ञापन, या हटाने के लिए पैसे</td></tr>
+          <tr><td>अकाउंट</td><td class="y">ज़रूरत नहीं</td><td>शुरू करने के लिए साइन-अप</td></tr>
+          <tr><td>इंटरनेट</td><td class="y">ज़रूरत नहीं, इजाज़त भी नहीं</td><td>अक्सर ज़रूरी</td></tr>
+          <tr><td>आपका डेटा</td><td class="y">आपके फ़ोन में ही रहता है</td><td>उनके सर्वर पर जाता है</td></tr>
+        </table>
+      </div>
+    </section>
+
+    <section class="faq" id="faq">
+      <div class="wrap">
+        <h2>सवाल</h2>
+        <details><summary>क्या अंकुर सच में मुफ़्त है?</summary><p>हाँ। अंकुर नवगुरुकुल ने बनाया है, एक non-profit जो कम आमदनी वाले परिवारों के बच्चों को पढ़ाता है। कोई विज्ञापन नहीं, कोई सब्सक्रिप्शन नहीं, कुछ ख़रीदना नहीं।</p></details>
+        <details><summary>क्या यह बिना इंटरनेट के चलता है?</summary><p>हाँ। अंकुर के पास इंटरनेट की इजाज़त ही नहीं है, इसलिए सब कुछ बिना इंटरनेट चलता है और आपका डेटा कभी फ़ोन से बाहर नहीं जाता।</p></details>
+        <details><summary>पोमोडोरो तरीका क्या है?</summary><p>25 मिनट ध्यान से पढ़ो, फिर 5 मिनट का ब्रेक लो, और दोहराओ। छोटे, तय समय के सेशन से शुरू करना और लगे रहना आसान होता है। अंकुर में दोनों समय बदल सकते हैं।</p></details>
+        <details><summary>क्या अंकुर ऐप ब्लॉक करता है?</summary><p>नहीं। अगर आप ऐप याद-दिलाना चालू करते हैं, तो आपके चुने ऐप खोलने पर अंकुर हल्के से वापस आने को कहता है। कुछ ब्लॉक नहीं होता, कुछ रिकॉर्ड नहीं होता।</p></details>
+        <details><summary>क्या मैं अपना डेटा नए फ़ोन में ले जा सकता/सकती हूँ?</summary><p>हाँ। सेटिंग्स में बैकअप सेव करें, एक फ़ाइल बनेगी। नए फ़ोन पर बैकअप वापस लाएँ से उसे खोलें।</p></details>
+        <details><summary>सुझाव कैसे भेजें?</summary><p>सेटिंग्स में सुझाव भेजें पर टैप करें, आपका ईमेल ऐप हमारी टीम के लिए संदेश के साथ खुलेगा। हम हर ईमेल पढ़ते हैं।</p></details>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="cta">
+          <h2>आज ही अपना पहला पेड़ लगाइए</h2>
+          <p>Android पर मुफ़्त। कोई विज्ञापन नहीं। कोई सब्सक्रिप्शन नहीं।</p>
+          <a class="play" href="https://play.google.com/store/apps/details?id=org.navgurukul.ankur&amp;referrer=utm_source%3Dankur_site_hi">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M4 2.5v19l10-9.5L4 2.5zm11.4 10.8 2.6 2.5-11.3 6.4 8.7-8.9zm0-2.6L6.7 1.8 18 8.2l-2.6 2.5zm3.9-1.7 3 1.7c.9.5.9 1.6 0 2.1l-3 1.7-2.8-2.7 2.8-2.8z"/></svg>
+            <span><small>पाएँ</small><b>Google Play</b></span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>अंकुर, <a href="https://www.navgurukul.org/">नवगुरुकुल</a> की ओर से, एक non-profit।</span>
+      <a href="privacy.html">निजता</a>
+      <a href="https://play.google.com/store/apps/dev?id=7281346806084799049">नवगुरुकुल के और मुफ़्त ऐप</a>
+      <a href="mailto:hi@navgurukul.org">hi@navgurukul.org</a>
+    </div>
+  </footer>
+</body>
+</html>
